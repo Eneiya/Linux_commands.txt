@@ -1,0 +1,50 @@
+#!/bin/bash
+
+pwd – Shows the current working directory
+ls – Lists files and folders
+ls -l – Lists files in long format
+ls -a – Shows hidden files
+cd – Change directory
+cd .. – Go back one directory
+cd ~ – Go to home directory
+
+mkdir – Create a new folder
+rmdir – Remove an empty folder
+rm filename – Delete a file
+rm -r foldername – Delete folder with files
+
+touch filename – Create an empty file
+cp file1 file2 – Copy file
+mv oldname newname – Rename or move a file
+cat filename – Show file content
+head filename – Show first 10 lines
+tail filename – Show last 10 lines
+
+echo "text" – Print text
+echo "text" >> file – Append text into a file
+
+man command – Show manual of a command
+clear – Clear the terminal
+
+whoami – Show current user
+hostname – Show computer name
+date – Show date and time
+uptime – Show system running time
+uname -a – Show system info
+
+chmod – Change file permissions
+chown – Change file owner
+grep "text" file – Search for text in a file
+
+
+
+
+
+
+
+
+
+
+
+
+
